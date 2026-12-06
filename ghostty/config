@@ -21,5 +21,6 @@ mouse-hide-while-typing = true
 resize-overlay = never
 
 keybind = ctrl+t=new_tab
+keybind = alt+enter=unbind
 
 async-backend = epoll

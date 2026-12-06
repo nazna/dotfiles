@@ -39,6 +39,7 @@ export SAVEHIST=1000000
 
 export DO_NOT_TRACK=1
 export DISABLE_TELEMETRY=1
+export ORI_TELEMETRY=0
 
 export DOTFILES=${DOTFILES:="${HOME}/work/github.com/nazna/dotfiles"}
 export XDG_CONFIG_HOME=${XDG_CONFIG_HOME:="${HOME}/.config"}

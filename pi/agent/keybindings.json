@@ -1,5 +1,6 @@
 {
   "tui.input.submit": "alt+enter",
   "tui.input.newLine": "enter",
-  "app.message.followUp": "ctrl+q"
+  "app.message.followUp": "ctrl+q",
+  "app.thinking.toggle": []
 }

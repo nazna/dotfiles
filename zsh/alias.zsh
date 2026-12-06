@@ -19,7 +19,8 @@ alias gpl='git pull'
 alias gg='git fetch --all --prune && git branch -vv | awk "/: gone]/{print \$1}" | xargs git branch -D'
 alias gpla='ghq list | ghq get --update --parallel'
 
-alias pic='pi --continue'
+alias pi='ori pi --'
+alias pic='ori pi -- --continue'
 
 if is_wsl; then
   alias pbcopy='clip.exe'
