@@ -1,6 +1,6 @@
 {
   "defaultProvider": "openrouter",
-  "defaultModel": "deepseek/deepseek-v4.1-flash-1017",
+  "defaultModel": "meta/muse-ember-1.1:free",
   "defaultThinkingLevel": "max",
   "defaultTools": [
     "+codemode"
