@@ -9,9 +9,7 @@
   "enableInstallTelemetry": false,
   "hideThinkingBlock": true,
   "lastChangelogVersion": "1.10.0",
-  "packages": [
-    "git:github.com/DietrichGebert/ponytail"
-  ],
+  "packages": [],
   "showHardwareCursor": true,
   "theme": "system"
 }
