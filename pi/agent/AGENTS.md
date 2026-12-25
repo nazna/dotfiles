@@ -24,3 +24,4 @@
 - OpenRouter をプロバイダーとして使っているとき URL をユーザーが入力したら WebFetch/WebSearch を利用してよい
 - git リポジトリの URL をユーザーが入力したら librarian スキルを利用する
 - ウェブ検索が必要な場合は codemode の `ALL_TOOLS` だけでなく OpenRouter をプロバイダーに利用している場合は Server Tools で利用できるものを確認する
+- Git コミットの SSH 署名は Bitwarden SSH Agent（`SSH_AUTH_SOCK=~/.bitwarden-ssh-agent.sock`、`socat` + `npiperelay.exe` 経由）が利用できるため、勝手に `commit.gpgsign=false` へ変更しない。`Couldn't find key in agent?` が出た場合はサンドボックスによるソケット遮断や Bitwarden のロック状態を確認する
