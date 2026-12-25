@@ -1,16 +1,17 @@
 {
+  "collapseChangelog": true,
   "defaultProvider": "openrouter",
-  "defaultModel": "deepseek/deepseek-v4.1-flash-1214",
+  "defaultModel": "mistralai/mistral-5-flash",
   "defaultThinkingLevel": "max",
   "defaultTools": [
     "+codemode"
   ],
   "enableInstallTelemetry": false,
-  "collapseChangelog": true,
   "hideThinkingBlock": true,
   "lastChangelogVersion": "1.10.0",
-  "theme": "system",
   "packages": [
     "git:github.com/DietrichGebert/ponytail"
-  ]
+  ],
+  "showHardwareCursor": true,
+  "theme": "system"
 }
