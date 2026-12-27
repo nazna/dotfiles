@@ -1,5 +1,6 @@
 {
   "breadcrumbs.enabled": false,
+  "chat.disableAIFeatures": true,
   "debug.javascript.codelens.npmScripts": "never",
   "editor.copyWithSyntaxHighlighting": false,
   "editor.cursorBlinking": "phase",
@@ -30,6 +31,8 @@
   "window.newWindowDimensions": "inherit",
   "window.restoreFullscreen": true,
   "window.titleBarStyle": "custom",
+  "window.customMenuBarAltFocus": false,
+  "window.enableMenuBarMnemonics": false,
   "workbench.colorTheme": "Catppuccin Frappé",
   "workbench.editor.highlightModifiedTabs": true,
   "workbench.iconTheme": "catppuccin-frappe",
