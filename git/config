@@ -1,7 +1,7 @@
 [user]
   name = nazna
   email = 14846330+nazna@users.noreply.github.com
-	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINYMjfHI+zhPqO0dAkNV0LBdIJxvB5f94XDBBmMoJYfV
+	signingkey = key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINYMjfHI+zhPqO0dAkNV0LBdIJxvB5f94XDBBmMoJYfV
 
 [init]
 
