@@ -5,14 +5,7 @@
 ## Usage
 
 ```sh
-curl -sSfL https://raw.githubusercontent.com/nazna/dotfiles/HEAD/install.sh | bash
-```
-
-インストールが完了したら以下のコマンドを実行する:
-
-```sh
-ssh-keygen -t ed25519
-cat ${HOME}/.ssh/id_ed25519.pub | pbcopy
+curl -fsSL https://raw.githubusercontent.com/nazna/dotfiles/HEAD/install.sh | bash
 ```
 
 ## Notes

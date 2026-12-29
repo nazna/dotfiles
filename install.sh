@@ -47,8 +47,8 @@ if is_wsl; then
   sudo ln -nfs "${DOTFILES}/misc/wsl.conf" /etc/wsl.conf
 
   mkdir -p "${HOME}/.config/systemd/user" "${HOME}/.local/bin"
-  win_local_app_data="$(powershell.exe -NoProfile -Command '$env:LOCALAPPDATA' | tr -d '\r')"
-  cp "$(wslpath "${win_local_app_data}")/Microsoft/WinGet/Packages/"albertony.npiperelay_*/npiperelay.exe "${HOME}/.local/bin/"
+  curl -fsSL -o "${HOME}/.local/bin/npiperelay.exe" https://github.com/albertony/npiperelay/releases/latest/download/npiperelay_windows_amd64.exe
+  chmod +x "${HOME}/.local/bin/npiperelay.exe"
   ln -nfs "${DOTFILES}/misc/wsl-bitwarden-ssh-agent.service" "${XDG_CONFIG_HOME}/systemd/user/bitwarden-ssh-agent.service"
   systemctl --user daemon-reload
   systemctl --user enable --now bitwarden-ssh-agent.service
