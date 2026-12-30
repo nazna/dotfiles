@@ -61,3 +61,18 @@ function gcma() {
 
   print -z "git commit -m \"${msg}\""
 }
+
+function tldraw() {
+  local win_local linux_local
+
+  win_local=$(cd /mnt/c && cmd.exe /c "echo %LOCALAPPDATA%" 2>/dev/null | tr -d '\r') || return 1
+  linux_local=$(wslpath -u "$win_local") || return 1
+
+  local exe="${linux_local}/Programs/tldraw office/tldraw office.exe"
+  
+  if [ $# -eq 0 ]; then
+    nohup "$exe" >/dev/null 2>&1 &
+  else
+    nohup "$exe" "$(wslpath -w "$1")" >/dev/null 2>&1 &
+  fi
+}
